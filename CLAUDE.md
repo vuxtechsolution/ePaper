@@ -27,7 +27,8 @@ company details or personal data in code or docs.
 | Folder | Contents |
 |--------|----------|
 | `docs/` | All documentation and posts (see below) |
-| `src/` | Firmware source code (ESP-IDF) |
+| `src/` | Firmware source code (ESP-IDF project) |
+| `docker/` | Build environment (`Dockerfile`, pins the ESP-IDF version) |
 | `hardware/` | Schematics, PCB files, bill of materials |
 | `hardware/kicad/` | KiCad 9 project: schematic, PCB, custom footprints/symbol, 3D models |
 | `hardware/reference/` | Vendor files, local only (git-ignored): for understanding the setup, never published |
@@ -112,9 +113,27 @@ Posts are read top to bottom and skimmed, so pictures carry the story and text s
 - Don't hand-edit the generated KiCad files. If the design moves to hand editing in the KiCad GUI, stop using the generators and say so here.
 - Don't write in docs, diagrams or generated files that the design is redrawn, traced or reconstructed from vendor material. Describe the board as it is.
 
+## Dev Setup (bench)
+
+- The board is on the dev PC at `/dev/ttyACM0` (ESP32-C3 USB-Serial/JTAG, 4 MB flash). Flashing runs on the host, not in Docker.
+- A USB camera at `/dev/video4` points at the panel. Grab a frame with `tools/camera_capture.sh <out.jpg>`. The camera sees the panel in its native landscape orientation (400×300, x=0 on the left, y=0 at the top).
+
+## Change Workflow
+
+- Break work into small commits: one logical change per commit.
+- Every change gets a short Markdown doc in `docs/changes/NNN-short-slug.md` (next number) that explains what changed, why, and how it was tested. Commit it with the change.
+- Every change that affects the display must be tested on the real panel through the camera: flash, wait for the refresh to finish, capture a frame, and check it shows what's expected. Save the photo in `docs/changes/images/NNN-*.jpg` and link it from the change doc. Don't call a display change done without this check.
+
 ## Source Code
 
-- All source code goes in the `src/` folder.
+- All source code goes in the `src/` folder. It's an ESP-IDF project (`src/main/`, later `src/components/`).
+- Firmware builds only inside Docker: `tools/build.sh` (any `idf.py` command, default `build`). Output: `src/build/`.
+- The ESP-IDF version is pinned in `docker/Dockerfile` and the image tag in `tools/build.sh`. Change both together.
+- Config lives in `src/sdkconfig.defaults` (committed). `src/sdkconfig` is generated and git-ignored.
+- UI: LVGL 9 through `src/components/epaper_lvgl/`. Use only `lv_color_black()`, `lv_color_white()`, `EPAPER_RED`, `EPAPER_YELLOW`. A refresh takes about 32 s, so update the screen on events only, never animate.
+- The panel driver is ours (`src/components/epd_gdey0420f51/`). Don't copy GPL code (e.g. GxEPD2) into the repo.
+- `src/dependencies.lock` pins the exact component versions: commit it.
+- Flash from the host: `tools/flash.sh`. Check the boot log: `tools/serial_log.py [seconds]`. Both use `uv`, nothing else to install.
 
 ## Git
 
@@ -122,3 +141,4 @@ Posts are read top to bottom and skimmed, so pictures carry the story and text s
 - Never commit directly to `main`: use a branch and a pull request.
 - Branch names: `post/NNN-slug` for a post, `feat/...` or `fix/...` for code.
 - Keep one post or one feature per pull request.
+- Claude only commits. Never push, open pull requests or change anything on GitHub: the user pushes and opens pull requests themselves.
