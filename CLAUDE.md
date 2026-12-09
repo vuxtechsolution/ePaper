@@ -112,6 +112,17 @@ Posts are read top to bottom and skimmed, so pictures carry the story and text s
 - Don't hand-edit the generated KiCad files. If the design moves to hand editing in the KiCad GUI, stop using the generators and say so here.
 - Don't write in docs, diagrams or generated files that the design is redrawn, traced or reconstructed from vendor material. Describe the board as it is.
 
+## Dev Setup (bench)
+
+- The board is on the dev PC at `/dev/ttyACM0` (ESP32-C3 USB-Serial/JTAG, 4 MB flash). Flashing runs on the host, not in Docker.
+- A USB camera at `/dev/video4` points at the panel. Grab a frame with `tools/camera_capture.sh <out.jpg>`. The camera sees the panel rotated 90°.
+
+## Change Workflow
+
+- Break work into small commits: one logical change per commit.
+- Every change gets a short Markdown doc in `docs/changes/NNN-short-slug.md` (next number) that explains what changed, why, and how it was tested. Commit it with the change.
+- Every change that affects the display must be tested on the real panel through the camera: flash, wait for the refresh to finish, capture a frame, and check it shows what's expected. Save the photo in `docs/changes/images/NNN-*.jpg` and link it from the change doc. Don't call a display change done without this check.
+
 ## Source Code
 
 - All source code goes in the `src/` folder.

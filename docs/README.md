@@ -14,6 +14,7 @@ docs/
 │       ├── linkedin.md     # Short LinkedIn version
 │       └── images/         # Images used only by this post
 ├── hardware/               # English hardware reference: pin map, schematic, layout
+├── changes/                # One short doc per change: what, why, how it was tested
 ├── notes/                  # Rough notes, photos, measurements: not for publishing
 ├── assets/                 # Images and files shared across several posts
 └── templates/post/         # Copy this folder to start a new post
