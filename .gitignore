@@ -11,3 +11,9 @@ fp-info-cache
 
 # Python
 __pycache__/
+# Firmware build (ESP-IDF)
+src/build/
+src/sdkconfig
+src/sdkconfig.old
+src/managed_components/
+.cache/

@@ -27,7 +27,8 @@ company details or personal data in code or docs.
 | Folder | Contents |
 |--------|----------|
 | `docs/` | All documentation and posts (see below) |
-| `src/` | Firmware source code (ESP-IDF) |
+| `src/` | Firmware source code (ESP-IDF project) |
+| `docker/` | Build environment (`Dockerfile`, pins the ESP-IDF version) |
 | `hardware/` | Schematics, PCB files, bill of materials |
 | `hardware/kicad/` | KiCad 9 project: schematic, PCB, custom footprints/symbol, 3D models |
 | `hardware/reference/` | Vendor files, local only (git-ignored): for understanding the setup, never published |
@@ -125,7 +126,10 @@ Posts are read top to bottom and skimmed, so pictures carry the story and text s
 
 ## Source Code
 
-- All source code goes in the `src/` folder.
+- All source code goes in the `src/` folder. It's an ESP-IDF project (`src/main/`, later `src/components/`).
+- Firmware builds only inside Docker: `tools/build.sh` (any `idf.py` command, default `build`). Output: `src/build/`.
+- The ESP-IDF version is pinned in `docker/Dockerfile` and the image tag in `tools/build.sh`. Change both together.
+- Config lives in `src/sdkconfig.defaults` (committed). `src/sdkconfig` is generated and git-ignored.
 
 ## Git
 
