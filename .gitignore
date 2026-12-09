@@ -1,0 +1,13 @@
+# Vendor reference files: local only, never published (see CLAUDE.md)
+hardware/reference/
+
+# KiCad: local state, backups, caches, build outputs
+hardware/kicad/build/
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.lck
+~*.lck
+
+# Python
+__pycache__/

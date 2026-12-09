@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" font-family="Helvetica, Arial, sans-serif">
+<title>GDEY0420F51 panel with example screen</title>
+<rect width="1200" height="820" fill="#ffffff"/>
+<text x="40" y="52" font-size="30" fill="#1f2937" text-anchor="start" font-weight="bold" >GDEY0420F51 e-paper panel</text>
+<text x="40" y="82" font-size="16" fill="#6b7280" text-anchor="start" font-weight="normal" >4.2" · 400×300 px · black / white / red / yellow</text>
+<rect x="408.5" y="669" width="160" height="70" fill="#f59e0b" opacity="0.85"/>
+<rect x="170" y="140" width="637" height="539" rx="4" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<rect x="191.7" y="161.0" width="593.6" height="445.2" fill="#f5f5f0" stroke="#9ca3af" stroke-width="1"/>
+<rect x="206.54" y="175.84" width="563.92" height="415.52" fill="none" stroke="#111" stroke-width="3"/>
+<text x="227.31599999999997" y="229.264" font-size="30" fill="#111" text-anchor="start" font-weight="bold" >ePaper Dashboard</text>
+<line x1="227.31599999999997" y1="250.04" x2="749.684" y2="250.04" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+<text x="227.31599999999997" y="303.464" font-size="18" fill="#111" text-anchor="start" font-weight="normal" >Temperature</text>
+<text x="227.31599999999997" y="368.76" font-size="46" fill="#dc2626" text-anchor="start" font-weight="bold" >24.6 °C</text>
+<text x="518.1800000000001" y="303.464" font-size="18" fill="#111" text-anchor="start" font-weight="normal" >Battery</text>
+<rect x="227.31599999999997" y="383.6" width="281.96" height="35.616" fill="#eab308"/>
+<text x="235.31599999999997" y="413.216" font-size="16" fill="#111" text-anchor="start" font-weight="bold" >Sunny · 18 Dec 2026</text>
+<rect x="518.1800000000001" y="324.24" width="178.07999999999998" height="59.36" fill="none" stroke="#111" stroke-width="3"/>
+<rect x="522.1800000000001" y="328.24" width="127.624" height="51.36" fill="#111"/>
+<rect x="696.26" y="342.048" width="11.872" height="23.744" fill="#111"/>
+<rect x="236.21999999999997" y="520.1279999999999" width="44.519999999999996" height="44.519999999999996" fill="#111"/>
+<rect x="307.452" y="490.448" width="44.519999999999996" height="74.2" fill="#111"/>
+<rect x="378.68399999999997" y="505.288" width="44.519999999999996" height="59.36" fill="#111"/>
+<rect x="449.916" y="460.768" width="44.519999999999996" height="103.88" fill="#eab308"/>
+<rect x="521.1479999999999" y="475.608" width="44.519999999999996" height="89.03999999999999" fill="#111"/>
+<rect x="592.38" y="445.928" width="44.519999999999996" height="118.72" fill="#dc2626"/>
+<rect x="663.612" y="490.448" width="44.519999999999996" height="74.2" fill="#111"/>
+<line x1="170" y1="110" x2="807" y2="110" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+<text x="488.5" y="102" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="normal" >91.0 mm</text>
+<line x1="140" y1="140" x2="140" y2="679" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+<text x="132" y="409.5" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="normal" transform="rotate(-90 132 409.5)">77.0 mm</text>
+<text x="488.5" y="632.2" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="normal" >active area 84.8 × 63.6 mm</text>
+<text x="488.5" y="769" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="normal" >24-pin FPC, 0.5 mm pitch</text>
+<text x="867" y="170" font-size="14" fill="#6b7280" text-anchor="start" font-weight="normal" >Size</text>
+<text x="867" y="192" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold" >4.2 inch</text>
+<text x="867" y="222" font-size="14" fill="#6b7280" text-anchor="start" font-weight="normal" >Resolution</text>
+<text x="867" y="244" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold" >400 × 300</text>
+<text x="867" y="274" font-size="14" fill="#6b7280" text-anchor="start" font-weight="normal" >Colours</text>
+<text x="867" y="296" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold" >Black/White/Red/Yellow</text>
+<text x="867" y="326" font-size="14" fill="#6b7280" text-anchor="start" font-weight="normal" >Full refresh</text>
+<text x="867" y="348" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold" >to be measured</text>
+<text x="867" y="378" font-size="14" fill="#6b7280" text-anchor="start" font-weight="normal" >Connector</text>
+<text x="867" y="400" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold" >24-pin, 0.5 mm</text>
+<text x="867" y="430" font-size="14" fill="#6b7280" text-anchor="start" font-weight="normal" >Operating</text>
+<text x="867" y="452" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold" >0 – 40 °C</text>
+<text x="40" y="800" font-size="13" fill="#6b7280" text-anchor="start" font-weight="normal" >Screen content is an example. Specs: Good Display (shared with successor GDEM042F52).</text>
+</svg>
