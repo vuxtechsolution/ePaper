@@ -141,3 +141,4 @@ Posts are read top to bottom and skimmed, so pictures carry the story and text s
 - Never commit directly to `main`: use a branch and a pull request.
 - Branch names: `post/NNN-slug` for a post, `feat/...` or `fix/...` for code.
 - Keep one post or one feature per pull request.
+- Claude only commits. Never push, open pull requests or change anything on GitHub: the user pushes and opens pull requests themselves.
