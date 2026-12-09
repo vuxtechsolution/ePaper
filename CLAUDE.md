@@ -116,7 +116,7 @@ Posts are read top to bottom and skimmed, so pictures carry the story and text s
 ## Dev Setup (bench)
 
 - The board is on the dev PC at `/dev/ttyACM0` (ESP32-C3 USB-Serial/JTAG, 4 MB flash). Flashing runs on the host, not in Docker.
-- A USB camera at `/dev/video4` points at the panel. Grab a frame with `tools/camera_capture.sh <out.jpg>`. The camera sees the panel rotated 90°.
+- A USB camera at `/dev/video4` points at the panel. Grab a frame with `tools/camera_capture.sh <out.jpg>`. The camera sees the panel in its native landscape orientation (400×300, x=0 on the left, y=0 at the top).
 
 ## Change Workflow
 

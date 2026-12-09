@@ -1,6 +1,6 @@
 # 001: Bench setup and change workflow rules
 
-![Bench camera view of the panel before any new firmware (rotated 90°)](images/001-camera-baseline.jpg)
+![Bench camera view of the panel before any new firmware (the demo draws in portrait, so the text looks rotated)](images/001-camera-baseline.jpg)
 
 ## What changed
 
@@ -20,7 +20,7 @@
 | Device | Path | Notes |
 |--------|------|-------|
 | ESP32-C3 Super Mini | `/dev/ttyACM0` | ESP32-C3 (QFN32) rev v0.4, 4 MB embedded flash, USB-Serial/JTAG, 160 MHz |
-| USB camera | `/dev/video4` | MJPEG, 1920×1080, sees the panel rotated 90° |
+| USB camera | `/dev/video4` | MJPEG, 1920×1080, sees the panel in landscape (native orientation) |
 
 ## How it was tested
 
