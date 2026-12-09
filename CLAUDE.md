@@ -130,6 +130,7 @@ Posts are read top to bottom and skimmed, so pictures carry the story and text s
 - Firmware builds only inside Docker: `tools/build.sh` (any `idf.py` command, default `build`). Output: `src/build/`.
 - The ESP-IDF version is pinned in `docker/Dockerfile` and the image tag in `tools/build.sh`. Change both together.
 - Config lives in `src/sdkconfig.defaults` (committed). `src/sdkconfig` is generated and git-ignored.
+- Flash from the host: `tools/flash.sh`. Check the boot log: `tools/serial_log.py [seconds]`. Both use `uv`, nothing else to install.
 
 ## Git
 
