@@ -130,6 +130,9 @@ Posts are read top to bottom and skimmed, so pictures carry the story and text s
 - Firmware builds only inside Docker: `tools/build.sh` (any `idf.py` command, default `build`). Output: `src/build/`.
 - The ESP-IDF version is pinned in `docker/Dockerfile` and the image tag in `tools/build.sh`. Change both together.
 - Config lives in `src/sdkconfig.defaults` (committed). `src/sdkconfig` is generated and git-ignored.
+- UI: LVGL 9 through `src/components/epaper_lvgl/`. Use only `lv_color_black()`, `lv_color_white()`, `EPAPER_RED`, `EPAPER_YELLOW`. A refresh takes about 32 s, so update the screen on events only, never animate.
+- The panel driver is ours (`src/components/epd_gdey0420f51/`). Don't copy GPL code (e.g. GxEPD2) into the repo.
+- `src/dependencies.lock` pins the exact component versions: commit it.
 - Flash from the host: `tools/flash.sh`. Check the boot log: `tools/serial_log.py [seconds]`. Both use `uv`, nothing else to install.
 
 ## Git
